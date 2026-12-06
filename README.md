@@ -76,6 +76,7 @@ Name | Description | GitHub Activity
 
 Name | Description | GitHub Activity
 ---- | ----------- | ---------------
+[cloud-data-status-mcp](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) | Open MCP server for live cloud and data provider status feeds and incident checks. | ![GitHub stars](https://img.shields.io/github/stars/theluckystrike/cloud-data-status-mcp.svg?style=social)
 
 ### Database
 
