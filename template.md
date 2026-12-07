@@ -99,7 +99,7 @@ Name | Description | GitHub Activity
 * [longevityframework/longevity](@ghRepo)
 * [outr/lucene4s](@ghRepo)
 * [kostaskougios/mapperdao](@ghRepo)
-* [mongo4s/mongo4s](@ghRepo)
+* [Sendline-now/mongo4s](@ghRepo)
 * [outworkers/morpheus](@ghRepo)
 * [neotypes/neotypes](@ghRepo)
 * [outworkers/phantom](@ghRepo)
@@ -209,6 +209,7 @@ Name | Description | GitHub Activity
 * [softwaremill/akka-http-session](@ghRepo)
 * [ticofab/aws-request-signer](@ghRepo)
 * [zalando/OAuth2-mock-play](@ghRepo)
+* [Sendline-now/oauth4s](@ghRepo)
 * [guardian/play-googleauth](@ghRepo)
 * [pac4j/play-pac4j](@ghRepo)
 * [t2v/play2-auth](@ghRepo)
@@ -470,7 +471,7 @@ Name | Description | GitHub Activity
 * [maxcellent/lamma](@ghRepo)
 * [xerial/larray](@ghRepo)
 * [Log4s/log4s](@ghRepo)
-* [logging4s/logging4s](@ghRepo)
+* [Sendline-now/logging4s](@ghRepo)
 * [7mind/izumi](@ghRepo)
 * [julien-truffaut/Monocle](@ghRepo)
 * [nscala-time/nscala-time](@ghRepo)
@@ -570,6 +571,7 @@ Name | Description | GitHub Activity
 Name | Description | GitHub Activity
 ---- | ----------- | ---------------
 * [erikvanoosten/metrics-scala](@ghRepo)
+* [Sendline-now/metrics4s](@ghRepo)
 
 ### Parsing
 
