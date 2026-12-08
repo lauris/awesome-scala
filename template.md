@@ -223,6 +223,7 @@ Name | Description | GitHub Activity
 * [ScorexProject/scrypto](@ghRepo)
 * [jmcardon/tsec](@ghRepo)
 * [blackdoor/jose](@ghRepo)
+* [sharma-bhaskar/aegis-kms](@ghRepo)
 
 ### Testing
 
